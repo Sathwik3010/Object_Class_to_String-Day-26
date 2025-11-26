@@ -1,0 +1,33 @@
+toString();
+equals()
+
+1) for any java Object whether it is predefined or customized the most commonly required methods are encapsulated into a separate class which is nothing but object class.
+
+2) As object class acts as a root or parent or super for all java classes, by default it's methods are available to every java class.
+
+Note: if our class doesn't extends any other class then it Is direct child class object if our class extends any other class then it is the indirect child class Object.
+
+toString()
+----------
+1. we can use this method to get String representation of an Object.
+2. whenever we are trying to print any Object reference internally toString() method will be executed.
+3. if our class doesn't contain toString() method then Object class toString() method will be executed.
+4. in Object class toString() method is implemented as follows.
+
+public String toString(){
+	return getClass().getName()+"@"+Integer.toHexString(hashCode());
+}
+
+5.to provide our own String representation we have to override toString() in our class.
+ex: for example whenever we are trying to print student reference to print his name and roll number we have override toString() method as follows.
+
+public String toString(){
+return name+","+rollno;
+
+equals() method
+----------------
+what are the difference between .equals method and == operator.
+----------------------------------------------------------------
+in the case of .equals method() meant for content comparison. if two String are having the same content if we apply .equals method between that 2 Strings then .equals method return true. 
+
+in the case of == operator meant for reference comparison where 2 objects are having location into same object reference then it will return true otherwise false.	 
